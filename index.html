@@ -124,7 +124,7 @@ footer { color: var(--muted); font-size: 13px; padding-block: 0 32px; }
 <script>
 const DATA = {
   updated: "Dec 5, 2026",
-  next: "Test 23",
+  next: "Test 26",
   areas: [
     { name: "UH-1 Huey helicopter", sum: "A flyable Huey with its own controls, cockpit and sound. Everyone can ride; flying is admins only while testing.", items: [
       ["Flying, startup and engine sound", "test", "Tap H for power, hold H to start or stop the engine. Full spool-up before takeoff"],
@@ -141,9 +141,9 @@ const DATA = {
       ["Rappel from the back seats", "test", "Under 120 ft and slow: look down at your door sill and hold F"],
       ["Fuel cans and gas pumps", "test", "Store a fuel can under each rear seat with F; fill up at gas pumps"],
       ["Gentler landings", "test", "No more hopping after a hard landing"],
-      ["The server flies the Huey for everyone aboard", "work", "Fixes the Huey not lifting off after the SCUM update; ready for the next test"],
-      ["Huey taxi to the four outposts", "work", "Book a flight at the Companion Hub: one way or round trip, back seats; ready for the next test"],
-      ["Pilot seat position", "work", "Sits back and lower, leaning a little forward"],
+      ["The server flies the Huey for everyone aboard", "test", "It lifts off again; smoother flight being worked on"],
+      ["Huey taxi to the four outposts", "test", "Book a flight at the Companion Hub: one way or round trip, back seats"],
+      ["Pilot seat position", "work", "Leaning forward a little more (next test)"],
       ["Pilot hands on the stick and throttle", "test", ""],
       ["Gun racks, one gun per back seat", "plan", ""],
       ["Heater that keeps everyone inside warm", "idea", ""]
@@ -155,16 +155,16 @@ const DATA = {
       ["Mech companion", "test", "Build it from parts at the Companion Hub"],
       ["Mech upgrades", "test", "Lights, arm cannon, kick and storage, one at a time"],
       ["Mech aims and fires its guns properly", "test", "Raises its gun and aims at the target"],
-      ["Mech Scrap MG: every round is a real shot", "work", "Its own bang per round; zombies hear it"],
-      ["Mech ammo and reload", "work", "Load it from an ammo box in your hands or rounds dropped next to it"],
-      ["Mech weapon switches", "work", "Turn the Scrap MG or the arm cannon on or off"],
-      ["Mech interface panel", "work", "Ammo, kills and condition on your screen while it follows you"],
-      ["Mech upgrades are yours for good", "work", "Take them off and put them back on at the Companion Hub"],
-      ["Drivable big mech", "work", "Ride on its back and steer it; admin testing first"],
+      ["Mech Scrap MG: every round is a real shot", "test", "Its own bang per round; zombies hear it"],
+      ["Mech ammo and reload", "test", "Load it from an ammo box in your hands or rounds dropped next to it"],
+      ["Mech weapon switches", "test", "Turn the Scrap MG or the arm cannon on or off"],
+      ["Mech interface panel", "test", "Ammo, kills and condition on your screen while it follows you"],
+      ["Mech upgrades are yours for good", "test", "Take them off and put them back on at the Companion Hub"],
+      ["Drivable big mech", "work", "Admin testing: better seat, camera and aiming next"],
       ["Mechs stay out of the trade post and HQ", "live", "They wait in line at the sale lot"],
       ["Companions never hurt other players outside PvP zones", "test", ""],
       ["Lockable mech storage", "test", "Owner only unless unlocked"],
-      ["Store, pick up and revive companions", "test", "At the Companion Hub. They come back out at the stable (next test)"],
+      ["Store, pick up and revive companions", "test", "At the Companion Hub; they come back out at the companion pickup spot"],
       ["Carry a wolf as an inventory item", "idea", ""],
       ["Sascha's favorite bone", "test", "Throw it and Sascha brings it back"],
       ["Good wolf treat", "test", "Red meat; Fenrir gets a short combat boost and faster healing"]
@@ -173,17 +173,17 @@ const DATA = {
       ["Two guards with dogs patrol the HQ", "test", "Opposite directions, cross at the front and back"],
       ["Guards fire real visible, audible shots", "test", "Each with a fixed weapon and look"],
       ["Guards take cover and move like real fighters", "test", "Against armed NPCs"],
-      ["Hire a squad to stay with you for a while", "test", "Scout, Fireteam or Black Ops at the Companion Hub; call them from the F9 menu"]
+      ["Hire a squad to stay with you for a while", "test", "Scout, Fireteam or Black Ops at the Companion Hub; hold up to 2 and call them from the F9 menu"]
     ]},
     { name: "Vending machines", sum: "Vending machines for credits, companions and player sales.", items: [
       ["Three vending machines", "test", "Look at one to see its name, tap F to open"],
       ["Companion Hub", "test", "Buy Sascha or Fenrir, a horse and saddle; build and upgrade a mech"],
-      ["Companion Hub sorted into categories", "work", "Shop, Stable, Revive and Mech upgrades instead of pages"],
-      ["Exchange: sell guns for credits", "test", "Approved guns in good condition only"],
+      ["Companion Hub sorted into categories", "test", "Shop (with Mech upgrades), Stable and Revive"],
+      ["Exchange: sell guns for credits", "test", "Approved guns in good condition only; a list shows which guns it buys"],
       ["Exchange: Barrett, memory modules, Phoenix tear, seaplane", "test", ""],
       ["Sell a vehicle and the used vehicle lot", "test", ""],
       ["Dark and Default machine skins", "test", ""],
-      ["Player vending machine", "test", "Players list their own items and vehicles for sale, with auctions"],
+      ["Player vending machine", "work", "Players list their own items and vehicles for sale, with auctions; safer item storage being built"],
       ["Build and place your own vending machine", "idea", "One that is entirely yours"]
     ]},
     { name: "Trade Post", sum: "Vendors and life at the player trade post.", items: [
@@ -198,7 +198,7 @@ const DATA = {
     { name: "Around the server", sum: "Smaller systems that make the base feel alive.", items: [
       ["Midnight fireworks (Night Show)", "work", "Turned off for now"],
       ["Base power, lights and turret ammo", "test", "Generators refuelled, turrets topped up, lights on whenever someone is here"],
-      ["Garden care", "work", "Not working yet"],
+      ["Garden care", "work", "Rebuilt: watering, weeding and replanting; next update"],
       ["Tall grass cleared inside the Kill Squad HQ", "live", ""],
       ["Four scheduled bonfires", "work", ""],
       ["Wall writing and billboards", "plan", "Write on walls inside your own flag; the text shrinks to fit"],
@@ -222,8 +222,9 @@ const DATA = {
       ["Ride your horse", "test", "Walk, trot and gallop"],
       ["Buy a horse and a saddle", "test", "At the Companion Hub; no saddle means walk only"],
       ["Stays where you leave it", "test", "Press F at its head to lead it; led, it walks at your side"],
-      ["No more blinking in and out", "work", "Ready for the next test"],
-      ["Keep your horse in the stable", "work", "Store it and pick it up at the Companion Hub"]
+      ["No more blinking in and out", "test", ""],
+      ["Keep your horse in the stable", "test", "Store it and pick it up at the Companion Hub"],
+      ["Rider sits on the saddle", "work", "Moves with the horse's back (next test)"]
     ]},
     { name: "Team Echo launcher", sum: "One launcher that keeps your mods up to date.", items: [
       ["Self-updating launcher", "live", "Update & Launch gets you the newest files"],
